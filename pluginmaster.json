@@ -75,10 +75,10 @@
         "Author":  "HarunaAya, Gemini",
         "Name":  "HuntOrchestrator",
         "InternalName":  "HuntOrchestrator",
-        "AssemblyVersion":  "1.0.2.0",
+        "AssemblyVersion":  "1.0.3.0",
         "Description":  "独立运行的 FFXIV 卫月（Dalamud）A/S 级狩猎调度总控插件。\n通过 IPC 串联国服 Sonar、Lifestream、Navex 与 AEAssist 4，支持 A 车（含落地开与倒数跟车）、S 怪（含 7S/其他S 分流、S 车带车、SS 前置保队等待与本体场景生成监测、本区吃完自动跨大区对策）、车头纯文本跨服/跨区集结指令、可选本地怪物狩猎招募板一键入队及战斗目标防 FATE 抢锁。输入 /ho 打开主界面，/ho stop 紧急停止。",
         "Punchline":  "A/S 级狩猎总控调度插件（国服 Sonar + Lifestream + Navex + AEAssist 4 + 喊话层门控）",
-        "Changelog":  "强化防误开怪硬拦截；重写本地怪物狩猎招募板（原生切页防误弹搜索窗、按「所在地」精准筛选、忽略仅剩青魔/驯兽师占位招募、自动点击参加并确认入队弹窗、A+B单人每15s补队与75%血量兜底）；新增本图SS前置保队与1-2分钟原地等待窗口；S非带车模式严格仅信任国服Sonar；跨大区超时提升至600s可调；开怪落点缓存与AEAssist自动避险改为会话级错帧单次开启消除每怪800ms卡顿。",
+        "Changelog":  "修复 S 狩猎带车模式下可能被后台 Sonar 新怪带偏的问题（默认开启屏蔽后台 Sonar 自动入队，保留击杀同步，车头报点绝对优先且绕过本区吃完宽限）；新增目标队列手动优先级排序功能（支持置顶/上移/下移/恢复自动排序，按真实执行顺位展示，且在 S 狩猎带车模式下三层禁用不生效）；同步发布纯净正式版构建。",
         "ApplicableVersion":  "any",
         "DalamudApiLevel":  15,
         "IsHide":  false,
@@ -101,6 +101,6 @@
         "CanUnloadAsync":  false,
         "LoadPriority":  0,
         "AcceptsFeedback":  true,
-        "LastUpdated":  "1798466617"
+        "LastUpdated":  "1798539248"
     }
 ]
