@@ -75,10 +75,10 @@
         "Author":  "HarunaAya, Gemini",
         "Name":  "HuntOrchestrator",
         "InternalName":  "HuntOrchestrator",
-        "AssemblyVersion":  "1.0.5.0",
+        "AssemblyVersion":  "1.0.6.0",
         "Description":  "独立运行的 FFXIV 卫月（Dalamud）A/S 级狩猎调度总控插件。\n通过 IPC 串联国服 Sonar、Lifestream、Navex 与 AEAssist 4，支持 A 车（含落地开与倒数跟车）、S 怪（含 7S/其他S 分流、S 车带车、SS 前置保队等待与本体场景生成监测、本区吃完自动跨大区对策）、车头纯文本跨服/跨区集结指令、可选本地怪物狩猎招募板一键入队及战斗目标防 FATE 抢锁。输入 /ho 打开主界面，/ho stop 紧急停止。",
         "Punchline":  "A/S 级狩猎总控调度插件（国服 Sonar + Lifestream + Navex + AEAssist 4 + 喊话层门控）",
-        "Changelog":  "修复豆豆柴「银泪湖」因主 WorldId (1183) 未匹配而被误拦截为非国服的问题（修正主 ID 为 1183 并保留 1200 别名，升级为 ID+服务器名双重国服校验并增强运行时 World 表兜底注册）；包含 S 车带车同点位旧 Sonar 目标升级激活修复。",
+        "Changelog":  "1. 适配国服 7.5 合区大水晶全服跨界：合并为统一「传送/跨界总体等待超时」（默认 600s，可调 30-1200s）；2. 彻底修复 5.0/6.0/7.0 击杀 S 怪后漏 SS 前置问题：新增击杀后 5 秒 SS 触发确认窗口、清除战斗期间 Sonar 重复入队的已死当前目标、支持 PrepTravel 晚到 SS 前置中止跨服并放回队列，同时补齐方框字形 [S][S] 喊话、Sonar Rank SSMinion 播报及 LiveTracker 前置小怪回调识别。",
         "ApplicableVersion":  "any",
         "DalamudApiLevel":  15,
         "IsHide":  false,
@@ -101,6 +101,6 @@
         "CanUnloadAsync":  false,
         "LoadPriority":  0,
         "AcceptsFeedback":  true,
-        "LastUpdated":  "1798647522"
+        "LastUpdated":  "1798733967"
     }
 ]
